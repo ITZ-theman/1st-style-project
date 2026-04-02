@@ -1,0 +1,151 @@
+header {
+  width: 100%;
+  height: 50px;
+  background-color: white;
+}
+body {
+  background-image: url("https://cdn.eso.org/images/newsfeature/eso0949a.jpg");
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#sorting {
+  border: 1px solid;
+  border-color: black;
+  background-color: white;
+  border-radius: 5px;
+  width: 50px;
+  height: 25px;
+  font-size: 18px;
+  margin-left: 5px;
+}
+#sorting:hover {
+  animation-duration: 5s;
+  color: white;
+  border: 2px solid;
+  border-color: white;
+  background-color: transparent;
+  border-radius: 5px;
+  font-size: 18px;
+}
+.sorting {
+  border: 1px solid;
+  border-color: black;
+  background-color: white;
+  border-radius: 5px;
+  width: 50px;
+  height: 25px;
+  font-size: 18px;
+}
+.sorting:hover {
+  animation-duration: 5s;
+  color: white;
+  border: 2px solid;
+  border-color: white;
+  background-color: black;
+  border-radius: 5px;
+  font-size: 18px;
+}
+#sorting1 {
+  border: 1px solid;
+  border-color: black;
+  background-color: white;
+  border-radius: 5px;
+  width: 50px;
+  height: 25px;
+  font-size: 18px;
+  padding-left: 10px;
+  margin-left: 5px;
+}
+#sorting1:hover {
+  animation-duration: 5s;
+  color: white;
+  border: 2px solid;
+  border-color: white;
+  background-color: transparent;
+  border-radius: 5px;
+  font-size: 18px;
+}
+#sorting2 {
+  border: 1px solid;
+  border-color: black;
+  background-color: white;
+  border-radius: 5px;
+  width: 50px;
+  height: 25px;
+  font-size: 18px;
+  margin-left: 5px;
+}
+#sorting2:hover {
+  animation-duration: 5s;
+  color: white;
+  border: 2px solid;
+  border-color: white;
+  background-color: transparent;
+  border-radius: 5px;
+  font-size: 18px;
+}
+#sorting3 {
+  border: 1px solid;
+  border-color: black;
+  background-color: white;
+  border-radius: 5px;
+  width: 50px;
+  height: 25px;
+  font-size: 18px;
+  padding-left: 10px;
+  margin-left: 12px;
+}
+#sorting3:hover {
+  animation-duration: 5s;
+  color: white;
+  border: 2px solid;
+  border-color: white;
+  background-color: transparent;
+  border-radius: 5px;
+  font-size: 18px;
+}
+#sorting4 {
+  border: 1px solid;
+  border-color: black;
+  background-color: white;
+  border-radius: 5px;
+  width: 50px;
+  height: 25px;
+  font-size: 18px;
+  margin-left: 15px;
+}
+#sorting4:hover {
+  animation-duration: 5s;
+  color: white;
+  border: 2px solid;
+  border-color: white;
+  background-color: transparent;
+  border-radius: 5px;
+  font-size: 18px;
+}
+#container {
+  background-image: linear-gradient(to right, cyan, rgb(27, 187, 241), blue);
+  border-radius: 10px;
+  border-color: black;
+  border: 3px solid;
+  width: 500px;
+  height: 800px;
+  margin-left: 600px;
+  margin-top: 50px;
+  padding-left: 100px;
+}
+.a {
+  margin-left: 50px;
+}
+input {
+  border-radius: 5px;
+  background-color: white;
+  border: 2px, solid;
+}
+th {
+  width: 50px;
+  font-size: large;
+}

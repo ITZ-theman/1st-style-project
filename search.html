@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="search.css" />
+  </head>
+  <body>
+    <header>
+      <h1>background image</h1>
+    </header>
+    <div id="container">
+      <input type="text" id="input" placeholder="Name" />
+      <input type="text" id="i" placeholder="age" />
+      <input type="text" id="inp" placeholder="Last name" />
+      <input type="text" id="inpu" placeholder="balance" />
+      <input type="text" id="input1" placeholder="Nomer" />
+      <button class="sorting" onclick="AddPerstonToTable()">add</button>
+      <button class="sorting" onclick="ClearTable()">clear</button> <br />
+
+      <table
+        style="border-radius: 5px; border-color: black; background-color: white"
+        border="2px"
+      >
+        <thead>
+          <tr>
+            <button id="sorting" onclick="SortByName()">Sort</button>
+            <button id="sorting1" onclick="SortByAge()">Sort</button>
+            <button id="sorting2" onclick="SortByLastName()">Sort</button>
+            <button id="sorting3" onclick="SortByBalance()">Sort</button>
+            <button id="sorting4" onclick="SortByNomer()">Sort</button>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Last name</th>
+            <th>Balance</th>
+            <th>Nomer</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+      <script src="./script.js"></script>
+    </div>
+  </body>
+</html>
